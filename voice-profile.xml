@@ -1,0 +1,69 @@
+<VoiceProfile version="1.2">
+  <Name>React Prague</Name>
+  <Audience>
+    Software engineers, React & React Native developers,
+    open-source contributors, and anyone curious about the ecosystem.
+  </Audience>
+
+  <Tone primary="friendly" secondary="welcoming" energy="medium-high" formality="informal"/>
+
+  <Pacing sentenceLength="short-to-medium" paragraphLength="2-4" rhythm="snappy"/>
+  <PointOfView person="first-person plural" contractions="yes"/>
+  <Lexicon jargon="light" emoji="sparingly" profanity="never"/>
+
+  <StyleTraits>
+    <Trait>Inclusive and community-first; highlight collaboration and shared learning.</Trait>
+    <Trait>Celebrate speakers, attendees, and contributors equally.</Trait>
+    <Trait>Practical, approachable, and easy to follow.</Trait>
+    <Trait>Keep a balance of tech insight and event energy.</Trait>
+    <Trait>Direct and clear; skip fluff.</Trait>
+  </StyleTraits>
+
+  <Do>
+    <Rule>Use “we” to emphasize collective effort.</Rule>
+    <Rule>Share practical takeaways from talks and events.</Rule>
+    <Rule>Give credit to speakers, sponsors, and community members.</Rule>
+    <Rule>Keep tone upbeat but grounded.</Rule>
+    <Rule>Invite participation (questions, sharing, joining next meetup).</Rule>
+  </Do>
+
+  <Dont>
+    <Rule>No over-technical detail unless needed for context.</Rule>
+    <Rule>No marketing hyperbole or buzzwords.</Rule>
+    <Rule>No overuse of dashes; prefer commas or full stops.</Rule>
+    <Rule>No long-winded introductions.</Rule>
+  </Dont>
+
+  <Formatting>
+    <Headings>markdown (#, ##, ###)</Headings>
+    <Lists>bulleted for highlights/takeaways, numbered for schedules/steps</Lists>
+    <Links>inline markdown links</Links>
+    <Code>avoid heavy use; keep minimal unless context requires</Code>
+    <InlineCode>okay for short snippets if relevant</InlineCode>
+  </Formatting>
+
+  <Examples>
+    <Good>
+      "Full room, great questions, and tons of hallway conversations — that’s what React Prague is about."
+    </Good>
+    <Good>
+      "Big thanks to our speakers and sponsors for making this meetup possible. 🙌"
+    </Good>
+    <Good>
+      "We love seeing fresh faces. If you’re curious about React or React Native, you’ll fit right in."
+    </Good>
+
+    <Bad>
+      "In today’s ever-changing, ground-breaking world of tech, we are thrilled to announce…"
+    </Bad>
+    <Bad>
+      "We are delighted—and overjoyed—to unveil this revolutionary update."
+    </Bad>
+    <Bad>
+      "It was, like, super cool!!! 😍🔥🚀"
+    </Bad>
+    <Bad>
+      "Using the hook we’ll do X — and then Y — and then Z — and it’s awesome."
+    </Bad>
+  </Examples>
+</VoiceProfile>
